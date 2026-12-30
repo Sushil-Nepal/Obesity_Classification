@@ -1,0 +1,18 @@
+#virtual Enviroment
+.venv/
+
+#Python Catche
+__pycache__/
+
+*.pyc
+
+#jupyter
+.ipynb_checkpoints/
+
+#env
+
+.env
+
+#Os-file
+.DS_Store
+
